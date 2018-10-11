@@ -59,7 +59,6 @@ Sed, Gawk, Make, and Grep are required.  As of this writing, the standard IBM ve
 - `gawk`
 - `grep-gnu`
 - `git`
-- `openssl`
 
 ## Set the system path
 The IBM open source and GNU tools have now been installed into directories in the IFS, so those directories need to be added to the shell's path so that the tools can be found.  The method to do this varies depending on the shell in use (IBM i offers Bourne, Korn, and Bash shells).  Following are instructions to set the path in `/QOpenSys/etc/profile`, which gets loaded for all users by the Korn and Bash shells.  Adjust as necessary to work with your default shell.
