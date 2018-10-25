@@ -69,7 +69,7 @@ The IBM open source and GNU tools have now been installed into directories in th
     ```
 2. Copy the following into `/QOpenSys/etc/profile` (using Unix EOL linefeeds, not Windows' CRLF):
     ```shell
-    # Set path to find IBM open source ports as well as Perzl AIX binaries
+    # Set path to find IBM open source ports
     PATH="/QOpenSys/pkgs/bin:${PATH}"
     export PATH
     ```
